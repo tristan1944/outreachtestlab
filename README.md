@@ -1,16 +1,16 @@
 # outreachtestlab
 
-Static website for **outreachtestlab.net**, used to test Explee.
+Static website for **outreachtestlab.net** (Outreach Test Lab), used to test Explee.
 
-## Structure
+## Pages
 
-- `index.html` - the site, including a commented-out Explee verification tag placeholder
-- `robots.txt` / `sitemap.xml` - basic crawler files
+- `index.html` - home: services, how it works, audience, FAQ, contact
+- `about.html` - about the company
+- `privacy.html` - privacy policy
+- `terms.html` - terms of service
+- `styles.css` - shared styles
+- `robots.txt` / `sitemap.xml` - crawler files
 
 ## Deploy
 
-Hosted as a Render static site (no build step; publish directory is the repo root).
-
-## TODO
-
-- Replace the Explee verification placeholder in `index.html` with the exact value Explee provides, then uncomment it.
+Hosted as a Render static site (no build step; publish directory is the repo root). Pushing to `main` redeploys automatically.
